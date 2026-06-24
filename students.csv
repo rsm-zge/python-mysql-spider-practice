@@ -1,0 +1,101 @@
+﻿student_no,name,gender,age,height_cm,major,email
+S0001,张婷,Male,19,171.4,Data Science,rdong@example.com
+S0002,陈雷,Female,21,185.4,Marketing,gwang@example.com
+S0003,刘超,Female,25,167.7,Business Analytics,juntang@example.net
+S0004,王璐,Female,20,172.3,Economics,yang04@example.net
+S0005,王雪梅,Female,18,185.9,Computer Science,lei30@example.net
+S0006,房旭,Female,25,162.5,Data Science,yang94@example.net
+S0007,隋丽华,Female,24,172.7,Finance,min32@example.org
+S0008,蔡燕,Female,24,162.1,Business Analytics,fangzhong@example.org
+S0009,聂帆,Female,25,157.5,Computer Science,nmeng@example.com
+S0010,李利,Female,20,161.2,Data Science,jing38@example.net
+S0011,苏勇,Male,25,182.1,Business Analytics,jie84@example.com
+S0012,张娟,Female,19,179.7,Marketing,mingtao@example.net
+S0013,顾欢,Female,22,189.5,Information Systems,guiyinglong@example.org
+S0014,王欣,Female,24,170.8,Economics,pantao@example.org
+S0015,任桂荣,Female,24,173.6,Marketing,yuanyan@example.org
+S0016,余涛,Male,19,161.8,Finance,yangmin@example.com
+S0017,李兰英,Female,18,155.3,Economics,mowei@example.org
+S0018,王畅,Male,25,155.0,Finance,taobai@example.net
+S0019,罗婷婷,Female,18,179.4,Data Science,ping14@example.com
+S0020,王斌,Male,26,178.1,Business Analytics,moyang@example.com
+S0021,郑帅,Female,20,172.7,Accounting,duanyang@example.org
+S0022,姜鑫,Female,25,168.6,Computer Science,izheng@example.org
+S0023,方莹,Female,25,189.7,Information Systems,jun16@example.net
+S0024,单洋,Female,21,187.4,Accounting,ayang@example.org
+S0025,胡慧,Female,18,182.9,Business Analytics,renming@example.com
+S0026,陈明,Female,22,175.6,Marketing,xyuan@example.net
+S0027,陈秀英,Female,22,189.1,Business Analytics,xiaduan@example.net
+S0028,张凤兰,Male,18,159.2,Marketing,qpeng@example.com
+S0029,赵桂香,Male,22,169.0,Accounting,duanmin@example.org
+S0030,鲁旭,Female,24,156.8,Accounting,qxie@example.org
+S0031,马莉,Male,22,186.4,Marketing,yuxia@example.com
+S0032,周凤兰,Female,26,182.6,Information Systems,yongjia@example.net
+S0033,段霞,Male,26,167.7,Data Science,qiaotao@example.com
+S0034,赵瑞,Male,22,163.9,Accounting,yan10@example.org
+S0035,田桂花,Female,22,158.9,Business Analytics,zhuna@example.com
+S0036,梁凤兰,Male,25,175.2,Finance,xiuying62@example.org
+S0037,陈刚,Male,18,184.1,Economics,bren@example.org
+S0038,欧琳,Male,24,170.7,Computer Science,yduan@example.org
+S0039,彭欢,Female,23,158.8,Marketing,zbai@example.org
+S0040,吴雪,Female,19,176.2,Business Analytics,chao43@example.com
+S0041,邢琳,Male,23,165.8,Computer Science,tangmin@example.com
+S0042,黄杰,Male,25,155.0,Finance,yangyan@example.net
+S0043,曾雪梅,Female,26,158.3,Marketing,plei@example.org
+S0044,萧荣,Female,22,178.8,Data Science,pingchang@example.com
+S0045,陈佳,Male,22,171.7,Marketing,szhao@example.com
+S0046,陈军,Female,26,178.3,Accounting,leijuan@example.com
+S0047,王红霞,Female,21,182.9,Economics,shitao@example.net
+S0048,车雪,Male,18,179.6,Business Analytics,yzheng@example.net
+S0049,刘欣,Male,23,168.0,Business Analytics,yonglin@example.org
+S0050,赵凤英,Male,21,184.6,Information Systems,pjia@example.com
+S0051,杨玉英,Female,20,177.9,Business Analytics,naye@example.com
+S0052,张秀兰,Female,22,188.8,Economics,jingzhou@example.com
+S0053,谢畅,Male,25,164.2,Accounting,ulu@example.net
+S0054,郭建国,Male,21,158.7,Economics,jie80@example.com
+S0055,陈静,Male,23,187.8,Economics,juan64@example.org
+S0056,郁涛,Male,20,167.7,Finance,kangyong@example.org
+S0057,李鑫,Male,20,168.2,Business Analytics,jinghou@example.net
+S0058,李玉英,Male,26,189.2,Computer Science,ping16@example.org
+S0059,董淑兰,Male,18,180.5,Accounting,xiefang@example.net
+S0060,宋建华,Female,26,176.2,Computer Science,hanxiulan@example.com
+S0061,刘颖,Female,22,171.3,Information Systems,mhan@example.org
+S0062,朱小红,Female,23,158.1,Business Analytics,moqiang@example.net
+S0063,牛英,Male,19,174.8,Marketing,gangdong@example.org
+S0064,王秀芳,Male,22,179.0,Economics,zhongmin@example.net
+S0065,曹佳,Male,23,157.4,Computer Science,wei06@example.net
+S0066,刘兰英,Male,26,178.4,Accounting,ming66@example.org
+S0067,吴凤英,Female,21,174.2,Data Science,naguo@example.org
+S0068,龙瑜,Male,18,177.8,Business Analytics,xiejun@example.org
+S0069,张倩,Female,23,165.1,Information Systems,lei58@example.net
+S0070,杨桂芝,Male,19,185.1,Data Science,vlin@example.net
+S0071,全林,Male,24,174.5,Business Analytics,weizheng@example.com
+S0072,吕慧,Female,18,176.6,Marketing,mingzou@example.com
+S0073,詹秀珍,Female,19,164.4,Finance,fchen@example.com
+S0074,徐桂荣,Male,23,158.7,Business Analytics,tzheng@example.net
+S0075,潘红,Female,20,187.2,Business Analytics,wliao@example.org
+S0076,樊荣,Female,19,180.3,Economics,yangliu@example.com
+S0077,陈帆,Female,24,184.8,Data Science,chaodong@example.net
+S0078,丁春梅,Male,18,175.3,Finance,chengang@example.org
+S0079,张淑华,Female,22,165.9,Data Science,yaojing@example.net
+S0080,蔡金凤,Female,26,164.1,Business Analytics,jchang@example.net
+S0081,孙燕,Male,18,169.5,Finance,liyong@example.net
+S0082,张杨,Female,20,157.2,Economics,qiang35@example.com
+S0083,张淑英,Male,22,157.9,Economics,ssun@example.com
+S0084,曾颖,Female,20,156.2,Business Analytics,jie73@example.org
+S0085,贺桂花,Female,25,155.4,Data Science,min14@example.com
+S0086,安丽,Male,21,161.7,Finance,chao63@example.net
+S0087,吴宇,Female,21,163.8,Business Analytics,xiaoxiulan@example.net
+S0088,高云,Male,22,165.7,Finance,qiaoli@example.com
+S0089,夏刚,Female,23,177.1,Finance,taodai@example.net
+S0090,马波,Female,22,180.2,Information Systems,jiangjing@example.net
+S0091,戴荣,Male,23,178.8,Accounting,yong29@example.org
+S0092,党桂香,Male,19,168.8,Marketing,yuanjuan@example.org
+S0093,高凤英,Male,22,162.5,Business Analytics,fang80@example.org
+S0094,王秀云,Male,21,172.5,Business Analytics,qiangluo@example.org
+S0095,黄建军,Female,25,178.3,Information Systems,chaowan@example.com
+S0096,杨淑英,Male,22,166.4,Information Systems,gangsong@example.net
+S0097,王欢,Male,23,189.6,Accounting,wangtao@example.net
+S0098,王佳,Female,21,184.6,Business Analytics,tbai@example.com
+S0099,刘刚,Female,22,189.9,Data Science,juan78@example.net
+S0100,陈亮,Male,26,174.0,Marketing,wei96@example.net
