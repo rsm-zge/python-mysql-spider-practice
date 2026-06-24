@@ -15,7 +15,7 @@ cursor.execute("SELECT COUNT(*) FROM students;")
 
 result = cursor.fetchone()
 
-print("students 表中的记录数量：", result[0])
+print("students 表中记录数量：", result[0])
 
 cursor.close()
 conn.close()

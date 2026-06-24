@@ -21,7 +21,7 @@ conn = pymysql.connect(
     host="localhost",
     port=3306,
     user="root",
-    password="miku3901",   # 改成你自己的 MySQL 密码
+    password="miku3901",
     database="internship_project",
     charset="utf8mb4"
 )
@@ -61,7 +61,7 @@ try:
 
 except Exception as e:
     conn.rollback()
-    print("插入失败，已回滚：", e)
+    print("插入失败：", e)
 
 finally:
     cursor.close()
